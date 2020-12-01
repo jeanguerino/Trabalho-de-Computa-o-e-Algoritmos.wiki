@@ -20,9 +20,9 @@ A entrada do usuário inclui:
 
 Aqui está um exemplo que indica como usar o script:
 
-**Mensagem                  Entrada do usuário**
-Dê o número de regras             3
-Dê o estado inicial               S
-Regra # 1                       S SS
-Regra # 2                       S (S)
-Regra # 3                        S e
+**Mensagem               //////   Entrada do usuário**
+Dê o número de regras    //////         3
+Dê o estado inicial      //////         S
+Regra # 1                //////       S SS
+Regra # 2                //////       S (S)
+Regra # 3                //////        S e
